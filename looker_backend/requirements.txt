@@ -1,0 +1,9 @@
+Flask
+flask-cors
+pymongo
+python-dotenv
+opencv-python
+ultralytics
+numpy
+requests
+insightface
